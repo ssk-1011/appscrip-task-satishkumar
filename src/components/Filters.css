@@ -1,0 +1,130 @@
+/* Filters.css */
+
+/* Sidebar container */
+.filters-sidebar {
+  background: #ffffff;
+  padding: 20px;
+  width: 260px;
+  height: fit-content;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 20px;
+}
+
+.filters-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.filters-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.clear-filters {
+  background: transparent;
+  border: none;
+  color: #ff6f61;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+}
+
+.clear-filters:hover {
+  color: #e63946;
+}
+
+/* Filter Section Styling */
+.filter-group {
+  margin-bottom: 25px;
+}
+
+.filter-group h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  font-weight: 600;
+  color: #333;
+}
+
+.filter-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filter-option {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.filter-option input {
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.filter-option span {
+  color: #555;
+}
+
+/* Price Filter Styles */
+.price-range {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.price-slider {
+  width: 100%;
+}
+
+.price-values {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Size Button Styling */
+.size-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.size-option {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease-in-out;
+}
+
+.size-option:hover {
+  border-color: #ff6f61;
+  color: #ff6f61;
+}
+
+.size-option.active {
+  background-color: #ff6f61;
+  color: white;
+  border-color: #ff6f61;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .filters-sidebar {
+    width: 100%;
+    position: relative;
+    margin-bottom: 20px;
+  }
+}
